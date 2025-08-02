@@ -8,7 +8,7 @@ import { setCredentials } from "@/lib/features/auth/authSlice"
 
 const DashboardPage = () => {
   const dispatch = useDispatch();
-  const { data: userData, refetch } = useGetProfileQuery();
+  const { refetch } = useGetProfileQuery();
 
   useEffect(() => {
     // Fetch user data and update Redux store on page load
@@ -26,7 +26,7 @@ const DashboardPage = () => {
     };
 
     updateUserData();
-  }, []); // Empty dependency array to run only once on mount
+  }, [dispatch, refetch]); // Include dependencies
 
   return (
     <AuroraBackground>

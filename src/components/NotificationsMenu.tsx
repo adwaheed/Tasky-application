@@ -7,9 +7,9 @@ import { Button } from "@/components/ui/button"
 import { useGetNotificationsQuery, useMarkNotificationAsReadMutation, useMarkAllNotificationsAsReadMutation } from "@/lib/services/api"
 import { useAuth } from "@/lib/hooks/useAuth"
 
-import { toast } from "sonner"
 
-interface Notification {
+
+interface NotificationType {
   _id: string
   message: string
   type: 'TASK_ASSIGNED' | 'TASK_CREATED' | 'TASK_STATUS_CHANGED' | 'TASK_UPDATED' | 'TASK_DELETED'

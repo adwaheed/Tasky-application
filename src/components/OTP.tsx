@@ -36,7 +36,7 @@ const OTP: React.FC = () => {
     }
   }, [countdown, isResendDisabled])
 
-  const { handleResendOtp, tempEmail } = useAuth();
+  const { handleResendOtp } = useAuth();
 
   const handleResendOTP = useCallback(async () => {
     try {
